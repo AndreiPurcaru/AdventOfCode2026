@@ -23,9 +23,9 @@ class Day1(override val fileName: String) : Day {
 }
 
 fun main() {
-    val day1Example = Day1("day1_example.txt")
-    println(day1Example.solve())
+    val dayExample = Day1("day1_example.txt")
+    println(dayExample.solve())
 
-    val day1 = Day1("day1.txt")
-    println(day1.solve())
+    val day = Day1("day1.txt")
+    println(day.solve())
 }
